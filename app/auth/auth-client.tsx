@@ -201,16 +201,9 @@ export function AuthPortal({ initialMode }: { initialMode: "login" | "signup" })
               <span>02 / 366 AI PROGRAM</span>
               <h3>366 AI Designer Workspace</h3>
               <p>
-                Launch the 366 AI Designer builder to create, edit and deploy websites and web applications powered by our sovereign 400B+ AI roadmap.
+                We’re developing our own AI code developer.
               </p>
-              <a
-                href="https://designer.366industries.com"
-                target="_blank"
-                rel="noreferrer"
-                className="button"
-              >
-                Launch 366 AI Designer <span>↗</span>
-              </a>
+              <a href="/ai-designer">AI development status</a>
             </article>
 
             <article className="member-portal-tile">
@@ -270,7 +263,7 @@ export function AuthPortal({ initialMode }: { initialMode: "login" | "signup" })
               <h4>Build Websites &amp; Apps with AI</h4>
               <p>
                 Move seamlessly into our guided AI software creation workspace at{" "}
-                <strong>designer.366industries.com</strong> backed by our 400B+ Sovereign AI compute roadmap.
+                <strong>366 AI Designer</strong> backed by our 400B+ Sovereign AI compute roadmap.
               </p>
             </div>
             <div className="auth-benefit-item">
@@ -466,14 +459,7 @@ export function AuthPortal({ initialMode }: { initialMode: "login" | "signup" })
             </div>
 
             <div className="auth-alt-actions">
-              <a
-                href="https://designer.366industries.com"
-                target="_blank"
-                rel="noreferrer"
-                className="button secondary auth-full-btn"
-              >
-                Open 366 AI Designer Workspace <span>↗</span>
-              </a>
+              <a href="/ai-designer">AI development status</a>
               <Link href="/donate" className="button secondary auth-full-btn">
                 Donate Without Creating an Account <span>↗</span>
               </Link>

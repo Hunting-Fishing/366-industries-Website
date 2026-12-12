@@ -53,9 +53,9 @@ export const ventures: Venture[] = [
     name: "366 AI Designer",
     category: "AI + Product Creation Program",
     division: "ai",
-    status: "Builder online • 400B+ AI Roadmap",
+    status: "In development",
     description:
-      "An AI-powered creation workspace designed to help people turn an idea into a working website or web application through clear conversation and visual building tools—backed by our sovereign 400B+ parameter AI compute architecture.",
+      "We’re developing our own AI code developer.",
     impact:
       "Give founders, small businesses and community builders the ability to create useful software while helping fund our global humanitarian missions.",
     href: "/ai-designer",
@@ -151,14 +151,14 @@ export const ventures: Venture[] = [
     name: "366 Purpose-Led Games",
     category: "Interactive Media & Impact Funding",
     division: "games",
-    status: "Prototype portfolio",
+    status: "In development",
     description:
-      "Purpose-led tabletop and digital games where players prepare for disasters, repair infrastructure, coordinate drone rescues and help fund real-world humanitarian deployments.",
+      "Our game division is in development.",
     impact:
       "Turn preparedness and problem-solving into replayable entertainment that channels proceeds into clean water and rescue operations.",
-    href: "/ventures/worldfix-games",
+    href: "/games",
     number: "10",
-    image: "/assets/carrington-protocol-hero.png",
+    image: "/assets/hero-solutions-today.png",
   },
   {
     slug: "remote-build-zone",

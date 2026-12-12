@@ -1,3 +1,4 @@
+import { redirect } from "next/navigation";
 import { notFound } from "next/navigation";
 import { ArrowLink, PageHero, Shell } from "../../components";
 import { projectDetails } from "../../site-data";
@@ -13,6 +14,8 @@ export default async function VentureDetail({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
+  if (slug === "worldfix-games") redirect("/games");
+  if (slug === "366-ai-designer") redirect("/ai-designer");
   const project = projectDetails.find((p) => p.slug === slug);
   if (!project) notFound();
   const external = project.nextStep.startsWith("http");

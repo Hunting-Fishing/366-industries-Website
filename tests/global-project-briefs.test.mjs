@@ -51,7 +51,7 @@ test("mission, water, and AI pages embed the project dossier", async () => {
   const [water, mission, ai] = await Promise.all([
     source("app/ventures/[slug]/page.tsx"),
     source("app/humanity/[slug]/page.tsx"),
-    source("app/ai-designer/page.tsx"),
+    source("app/admin/ai-designer/page.tsx"),
   ]);
   assert.match(water, /<ProjectBriefTabs project="water"/);
   for (const project of ["water", "coastal", "rescue"]) {

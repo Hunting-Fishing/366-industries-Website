@@ -143,14 +143,7 @@ export function Header() {
                 Sign Up
               </Link>
             )}
-            <a
-              className="nav-launch"
-              href="https://designer.366industries.com"
-              target="_blank"
-              rel="noreferrer"
-            >
-              Launch AI Designer <span aria-hidden="true">↗</span>
-            </a>
+
           </div>
         </nav>
       </header>
@@ -216,7 +209,6 @@ export function Footer() {
             <Link href="/grants#grant-programs">International Grant Matching Matrix</Link>
             <Link href="/grants#capital-budget">$385K Capital &amp; Equipment Stack</Link>
             <Link href="/ai-designer">366 AI Designer Program</Link>
-            <Link href="/ai-designer#sovereign-compute">400B+ Sovereign AI Compute Core</Link>
             <Link href="/about">Governance &amp; Partner Information</Link>
           </div>
         </div>
@@ -228,7 +220,7 @@ export function Footer() {
             <Link href="/signup">Create a 366 Account (Sign Up)</Link>
             <Link href="/ventures">All Separated Ventures</Link>
             <Link href="/ventures/pipe-buyer">Pipe Buyer Marketplace</Link>
-            <Link href="/games">366 Purpose-Led Games</Link>
+            <Link href="/games">Game Division</Link>
             <Link href="/future">Community Innovation Pipeline</Link>
           </div>
         </div>

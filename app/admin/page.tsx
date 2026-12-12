@@ -150,7 +150,8 @@ export default async function AdminPage() {
             <Link href="/grants" target="_blank">
               Global Grant &amp; $385K Capital Dossier (/grants) ↗
             </Link>
-            <Link href="/ai-designer" target="_blank">
+            <Link href="/admin/games">Game Division</Link>
+            <Link href="/admin/ai-designer" target="_blank">
               366 AI Designer &amp; 400B+ Compute (/ai-designer) ↗
             </Link>
             <Link href="/ventures" target="_blank">

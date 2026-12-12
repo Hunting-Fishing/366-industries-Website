@@ -30,7 +30,7 @@ const heroShowcaseCards = [
   },
   {
     code: "04 / 366 AI PROGRAM",
-    title: "366 AI Designer & 400B+ Core",
+    title: "366 AI Designer",
     subtitle: "Digital tools and a separate, evidence-led offline AI infrastructure roadmap",
     image: "/assets/sovereign-ai-400b-core.png",
     href: "/ai-designer",
@@ -366,60 +366,10 @@ export default function Home() {
       {/* DIRECT DONATIONS SECTION ON HOMEPAGE */}
       <DonationSection compact />
 
-      {/* SECTION 3: DEDICATED 366 AI PROGRAM SPOTLIGHT (CLEANLY SEPARATED) */}
-      <section className="section ai-spotlight-section">
-        <div className="ai-spotlight-box">
-          <div className="ai-spotlight-copy">
-            <div className="eyebrow ai-online">
-              <i aria-hidden="true" /> 366 AI PROGRAM • ONLINE &amp; EXPANDING
-            </div>
-            <div className="section-label" style={{ marginTop: "16px" }}>
-              03 / Software Creation &amp; Sovereign 400B+ AI Compute Division
-            </div>
-            <h2>
-              366 AI Designer &amp;<br />
-              <em>400B+ Sovereign AI Core.</em>
-            </h2>
-            <p>
-              Our <strong>366 AI Program</strong> is cleanly separated into its own dedicated technology division while sharing core infrastructure with our humanitarian operations. <strong>366 AI Designer</strong> empowers founders, small businesses and community builders to turn ideas into working websites and web applications through natural conversation and visual building tools.
-            </p>
-            <p>
-              Behind the scenes, our <strong>400B+ Parameter Local AI Compute Roadmap</strong> powers both 366 AI Designer code synthesis and our offline field intelligence—running real-time shark/crocodile computer vision, thermal search-and-rescue detection and aquifer telemetry even when typhoons sever internet connectivity.
-            </p>
-            <div className="actions">
-              <ArrowLink href="https://designer.366industries.com" external>
-                Launch 366 AI Designer
-              </ArrowLink>
-              <ArrowLink href="/ai-designer" secondary>
-                Explore 366 AI Program &amp; 400B+ Compute
-              </ArrowLink>
-            </div>
-          </div>
-
-          <div className="ai-spotlight-cards">
-            <div
-              className="ai-spotlight-visual-frame"
-              style={{ backgroundImage: "url('/assets/sovereign-ai-400b-core.png')" }}
-              aria-label="366 AI Designer and 400B+ Sovereign AI Compute Center"
-            >
-              <span>SOVEREIGN 400B+ AI &amp; TELEMETRY CORE</span>
-            </div>
-            <div className="ai-mini-card">
-              <span>01 / PRODUCT BUILDER</span>
-              <h4>366 AI Designer Workspace</h4>
-              <p>
-                Move from plain-language concept to a structured, visual and deployable web application at designer.366industries.com.
-              </p>
-            </div>
-            <div className="ai-mini-card">
-              <span>02 / HUMANITARIAN CV &amp; TELEMETRY</span>
-              <h4>Offline Coastal &amp; Disaster AI</h4>
-              <p>
-                Powers real-time shark/crocodile aerial detection, flood survivor thermal recognition and predictive borehole pump diagnostics.
-              </p>
-            </div>
-          </div>
-        </div>
+      <section className="section">
+        <h2>366 AI Designer</h2>
+        <p>We’re developing our own AI code developer.</p>
+        <ArrowLink href="/ai-designer">Project status</ArrowLink>
       </section>
 
       {/* SECTION 4: GLOBAL GRANT CANDIDATE QUALIFICATION MATRIX */}
