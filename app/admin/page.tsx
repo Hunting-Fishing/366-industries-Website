@@ -40,7 +40,7 @@ export default async function AdminPage() {
             <span>366</span> INDUSTRIES
           </Link>
           <div className="section-label">
-            Root Admin: Jordilwbailey@gmail.com • Users &amp; Platform Control
+            Root Admin: Jordilwbailey@gmail.com • Users & Platform Control
           </div>
           <h1>Admin portal</h1>
           <p>
@@ -59,7 +59,7 @@ export default async function AdminPage() {
               ← Return to public website
             </Link>
             <Link className="admin-back" href="/login">
-              Member &amp; Donor Login →
+              Member & Donor Login →
             </Link>
           </div>
         </section>
@@ -92,7 +92,7 @@ export default async function AdminPage() {
           <div className="section-label">
             Executive Administration • Jordilwbailey@gmail.com
           </div>
-          <h1>366 &amp; 1st Defence Control Room</h1>
+          <h1>366 & 1st Defence Control Room</h1>
           <p>
             Full control over registered users, administrator roles, humanitarian donation pledges, grant dossiers and live website routes.
           </p>
@@ -102,8 +102,21 @@ export default async function AdminPage() {
 
       <section className="admin-grid">
         <article className="admin-panel" style={{gridColumn:"1 / -1",border:"1px solid #45c4a2"}}>
+          <span>01 / CONTRACTS & GRANTS</span>
+          <h2>SAM.gov Opportunity Tracker</h2>
+          <p>
+            Full webapp tracker for federal contracts and grants. Log opportunities, deadlines, proposals, emails, messages, and activity — inspired by SAMstream.
+          </p>
+          <div className="admin-links">
+            <Link href="/contracts">
+              ↗ Open Contracts Tracker
+            </Link>
+          </div>
+        </article>
+
+        <article className="admin-panel" style={{gridColumn:"1 / -1",border:"1px solid #45c4a2"}}>
           <span>02 / JORDI'S PERSONAL BUSINESS SPACE</span>
-          <h2>Jordi Shopify &amp; Promotions</h2>
+          <h2>Jordi Shopify & Promotions</h2>
           <p>
             Your private workspace within 366 Industries for Shopify,
             dropshipping, print-on-demand, digital products, original creations,
@@ -113,7 +126,7 @@ export default async function AdminPage() {
           </p>
           <div className="admin-links">
             <Link href="/admin/jordi-shopify-promotions">
-              ↗ Open Jordi Shopify &amp; Promotions
+              ↗ Open Jordi Shopify & Promotions
             </Link>
           </div>
         </article>
@@ -127,32 +140,32 @@ export default async function AdminPage() {
 
         <article className="admin-panel">
           <span>03 / LIVE WEBSITE ROUTES</span>
-          <h2>Public &amp; Portal Pages</h2>
+          <h2>Public & Portal Pages</h2>
           <div className="admin-links">
             <Link href="/" target="_blank">
               Homepage (/) ↗
             </Link>
             <Link href="/donate" target="_blank">
-              Donations &amp; Sponsorship Portal (/donate) ↗
+              Donations & Sponsorship Portal (/donate) ↗
             </Link>
             <Link href="/login" target="_blank">
-              Member &amp; Admin Login (/login) ↗
+              Member & Admin Login (/login) ↗
             </Link>
             <Link href="/signup" target="_blank">
               Account Registration (/signup) ↗
             </Link>
             <Link href="/water" target="_blank">
-              Solar Borehole &amp; Smart Water Hubs (/water) ↗
+              Solar Borehole & Smart Water Hubs (/water) ↗
             </Link>
             <Link href="/humanity" target="_blank">
-              Coastal Shark/Crocodile &amp; Rescue Drones (/humanity) ↗
+              Coastal Shark/Crocodile & Rescue Drones (/humanity) ↗
             </Link>
             <Link href="/grants" target="_blank">
-              Global Grant &amp; $385K Capital Dossier (/grants) ↗
+              Global Grant & $385K Capital Dossier (/grants) ↗
             </Link>
             <Link href="/admin/games">Game Division</Link>
             <Link href="/admin/ai-designer" target="_blank">
-              366 AI Designer &amp; 400B+ Compute (/ai-designer) ↗
+              366 AI Designer & 400B+ Compute (/ai-designer) ↗
             </Link>
             <Link href="/ventures" target="_blank">
               Separated Ventures Portfolio (/ventures) ↗
@@ -161,7 +174,7 @@ export default async function AdminPage() {
         </article>
 
         <article className="admin-panel">
-          <span>04 / FUNDRAISING &amp; GRANTS</span>
+          <span>04 / FUNDRAISING & GRANTS</span>
           <h2>Live Campaigns</h2>
           {campaigns.map((campaign) => (
             <Link
