@@ -362,6 +362,16 @@ body { background: #ffffff; color: var(--ivory); }
 .salt-buyer-tags span { color: #075e5b; border-color: #a9d9ce; }
 
 /* Photo-led storytelling is the only dark treatment: preserve contrast. */
+.page-hero.page-hero-image {
+  background-color: #071014;
+  background-image:
+    linear-gradient(90deg, rgba(7, 16, 20, 0.94) 0%, rgba(7, 16, 20, 0.8) 45%, rgba(7, 16, 20, 0.42) 100%),
+    linear-gradient(0deg, rgba(7, 16, 20, 0.72), transparent 48%),
+    var(--page-hero-image);
+  background-size: cover;
+  background-position: center;
+  border-bottom-color: rgba(255, 255, 255, 0.14);
+}
 .page-hero-image,
 .pipe-hero,
 .salt-hero,
@@ -371,6 +381,9 @@ body { background: #ffffff; color: var(--ivory); }
 .salt-closing,
 .home-hero {
   color: #fff;
+}
+.page-hero-image .eyebrow {
+  color: #d6fff4;
 }
 .page-hero-image .page-intro,
 .salt-hero p,

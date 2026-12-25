@@ -228,7 +228,7 @@ export function Footer() {
 
       <div className="footer-bottom">
         <span>Global Humanitarian Efforts for Safety • Local Partnerships • Measurable Impact</span>
-        <span>© {new Date().getFullYear()} 366 Industries &amp; 1st Defence Industries • Humanitarian Funding &amp; Grant Transparency</span>
+        <span>© {new Date().getFullYear()} 366 Industries Group LLC • 366 Industries &amp; 1st Defence Industries • Humanitarian Funding &amp; Grant Transparency</span>
       </div>
     </footer>
   );

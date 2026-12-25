@@ -63,9 +63,9 @@ export default function AboutPage() {
           </div>
           <div>
             <span>03 / UNITED STATES</span>
-            <h3>Wyoming LLC</h3>
+            <h3>366 Industries Group LLC</h3>
             <p>
-              US corporate structure supporting North American equipment sourcing, commercial platforms and international development grant execution.
+              Registered Wyoming LLC (30 N Gould St, Sheridan, WY 82801-6317, United States) supporting North American equipment sourcing, commercial platforms, and international grant execution.
             </p>
           </div>
           <div>
@@ -114,11 +114,26 @@ export default function AboutPage() {
               100% non-repayable humanitarian, WASH, coastal safety, disaster relief, clean energy microgrid and sovereign 400B+ AI compute grant execution.
             </p>
           </div>
-          <ArrowLink href="mailto:partnerships@366industries.com">
-            Begin an institutional grant or partnership inquiry
+          <div>
+            <span>04 / LEGAL ENTITY &amp; CONTACT</span>
+            <h3>366 Industries Group LLC</h3>
+            <p>
+              <strong>Registered Address:</strong> 30 N Gould St, Sheridan, WY 82801-6317, United States
+              <br />
+              <strong>Phone:</strong> <a href="tel:+12364896768">+1 (236) 489-6768</a>
+              <br />
+              <strong>Administration:</strong>{" "}
+              <a href="mailto:admin@366industries.com">admin@366industries.com</a>
+              <br />
+              <strong>Partnerships &amp; Grants:</strong>{" "}
+              <a href="mailto:partnerships@366industries.com">partnerships@366industries.com</a>
+            </p>
+          </div>
+          <ArrowLink href="mailto:admin@366industries.com">
+            Contact 366 Industries Group LLC
           </ArrowLink>
           <small>
-            Official institutional verification &amp; audit desk for 366 Industries &amp; 1st Defence Industries.
+            Official corporate verification &amp; audit desk for 366 Industries Group LLC &amp; 1st Defence Industries.
           </small>
         </div>
       </section>
