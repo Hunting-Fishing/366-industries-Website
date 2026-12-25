@@ -19,9 +19,6 @@ const oswald = Oswald({ variable: "--font-display", subsets: ["latin"] });
 export const metadata: Metadata = {
   title: { default: "366 Industries — Building What Humanity Needs Next", template: "%s | 366 Industries" },
   description: "Practical projects supporting humanitarian response, community opportunity, local commerce, mobility, global connection and original games.",
-  other: {
-    "codex-preview": "development",
-  },
   icons: {
     icon: "/favicon.svg",
     shortcut: "/favicon.svg",
